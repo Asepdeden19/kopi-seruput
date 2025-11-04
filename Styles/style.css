@@ -1,0 +1,400 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  margin: 0%;
+  padding: 0%;
+  animation: fadeIn 2s ease-in-out;
+}
+
+h1 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+}
+
+h2 {
+  color: #f5f5f5;
+}
+
+h3 {
+  color: #f5f5f5;
+}
+
+header {
+  position: relative;
+}
+
+nav {
+  background-color: transparent;
+  padding: 5px;
+  text-align: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+nav li {
+  display: inline;
+  list-style-type: none;
+  margin-right: 20px;
+}
+
+nav a {
+  font-size: 18px;
+  font-weight: 400;
+  text-decoration: none;
+  color: #f2f2f2;
+}
+
+nav a:hover {
+  font-weight: bold;
+  color: white;
+}
+
+.jumbotron {
+  font-size: 20px;
+  padding: 60px;
+  height: 100vh;
+  background-image: url("Image/kopi.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: rgba(0, 0, 0, 0.5);
+  background-blend-mode: overlay;
+  text-align: center;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.jumbotron p {
+  font-weight: normal;
+}
+
+main {
+  padding: 20px;
+  overflow: auto;
+  background-color: #1e1e1e;
+}
+
+.card {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.paragraf {
+  text-align: justify;
+  font-family: "poppins";
+  color: #f5f5f5;
+}
+
+.about-section {
+  display: flex;
+  align-items: center;
+}
+
+.about-image {
+  width: 250px;
+  height: 200px;
+  margin-right: 20px;
+  object-fit: cover;
+}
+
+.about-text {
+  flex: 1;
+}
+
+#Menu h2 {
+  margin-bottom: 30px;
+}
+
+.menu-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.menu-item {
+  flex: 1;
+  min-width: 250px;
+  text-align: center;
+  opacity: 0;
+  animation: fadeIn 1s ease-in-out forwards;
+}
+
+.menu-item img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.price {
+  font-weight: bold;
+  color: #02a405;
+  margin: 5px 0;
+}
+
+.menu-item p {
+  font-family: "poppins";
+  color: #f5f5f5;
+}
+
+.menu-item:nth-child(1) {
+  animation-delay: 0s;
+  margin-top: -20px;
+}
+
+.menu-item:nth-child(2) {
+  animation-delay: 0.3s;
+  margin-top: 40px;
+}
+
+.menu-item:nth-child(3) {
+  animation-delay: 0.6s;
+  margin-top: -20px;
+}
+
+.menu-item:nth-child(4) {
+  animation-delay: 0.9s;
+  margin-top: 40px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#Galeri {
+  margin-bottom: 60px;
+}
+
+.gallery-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.gallery-item img:hover {
+  transform: scale(1.05);
+}
+
+.owner-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.owner-text {
+  flex: 1;
+}
+
+.owner-text h2 {
+  color: #f5f5f5;
+}
+
+.owner-text p {
+  color: #f5f5f5;
+}
+
+.owner-photo img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.testimoni-container {
+  display: flex;
+  width: 1000%;
+  animation: slide 97s infinite linear;
+  overflow: hidden;
+}
+
+.testimoni-item {
+  width: 10%;
+  flex-shrink: 0;
+  background-color: #2a2a2a;
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 5px solid #02a405;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.testimoni-item p {
+  font-family: "poppins";
+  color: #f5f5f5;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.testimoni-item cite {
+  font-style: italic;
+  color: #cccccc;
+  font-size: 14px;
+}
+
+@keyframes slide {
+  0% {
+    transform: translateX(0%);
+  }
+  90% {
+    transform: translateX(-90%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+footer {
+  border-top: 1px solid #ddd;
+  background-color: #e5e5e5;
+  color: #333;
+  padding: 40px 20px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 20px;
+}
+
+.footer-column {
+  flex: 1;
+  text-align: left;
+}
+
+.footer-column h3 {
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: #047713;
+}
+
+.footer-column p {
+  margin: 5px 0;
+  font-size: 14px;
+  line-height: 1.5;
+  display: flex;
+  align-items: center;
+}
+
+.footer-column p i {
+  margin-right: 8px;
+  font-size: 16px;
+}
+
+@media screen and (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-column {
+    margin-bottom: 20px;
+  }
+
+  nav {
+    padding: 10px;
+  }
+
+  nav li {
+    display: block;
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+
+  .jumbotron {
+    height: 50vh;
+    padding: 30px;
+    font-size: 18px;
+  }
+
+  .menu-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .menu-item {
+    min-width: unset;
+  }
+
+  .owner-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .owner-photo img {
+    width: 200px;
+    height: 200px;
+  }
+
+  main {
+    padding: 10px;
+  }
+
+  .card {
+    padding: 15px;
+  }
+
+  .testimoni-container {
+    width: 500%;
+    animation-duration: 50s;
+  }
+
+  .testimoni-item {
+    width: 20%;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .menu-container {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-container {
+    grid-template-columns: 1fr;
+  }
+
+  .jumbotron h1 {
+    font-size: 24px;
+  }
+
+  .jumbotron p {
+    font-size: 16px;
+  }
+
+  .testimoni-item p {
+    font-size: 14px;
+  }
+}
